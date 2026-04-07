@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form sign in</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>sign-inform</h2>
+      <form id="loginform">
+        <div class="row">
+          <label for="username">username</label>
+          <br />
+          <input
+            type="text"
+            id="username"
+            required
+            placeholder="enter username"
+          />
+        </div>
+        <div class="row">
+          <label for="password">password</label>
+          <br />
+          <input
+            type="password"
+            id="password"
+            required
+            placeholder="enter username"
+          />
+          <span class="toggle" onclick="togglepassword()">
+            <img
+              src="https://cdn-icons-png.flaticon.com/128/159/159604.png"
+              alt="show"
+              width="20px"
+            />
+          </span>
+        </div>
+        <div class="row">
+          <button type="submit">SIGN IN</button>
+        </div>
+        <div class="link">
+          do u have already account? <span><a href="#">click here</a></span>
+        </div>
+      </form>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
